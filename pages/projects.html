@@ -3,15 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>All About Jayda!</title>
+    <title>Projects | Jayda Fountain</title>
     <!-- Link to CSS file (relative path for previews) -->
-    <link rel="stylesheet" href="./styles.css">
+     <!-- https://freefrontend.com/javascript-carousels/ -->
+    <link rel="stylesheet" href="../layout/styles.css">
 </head>
 
 <body class="animated-gradient-background">
-    <div class="box">
-        Welcome to my about me page!
+    <div class="button-menu">
+        <button type="button" class="menu btn-glass" onclick="location.href='/pages/aboutMe.html'">About Me</button>
+        <button type="button" class="menu btn-glass" onclick="location.href='/pages/experience.html'">Experience</button>
+        <button type="button" class="menu btn-glass" onclick="location.href='/pages/projects.html'">Projects</button>
+        <button type="button" class="menu btn-glass" onclick="location.href='/pages/awards.html'">Awards</button>
+        <button type="button" class="menu btn-glass" onclick="location.href='/pages/japan.html'">Japan</button>
     </div>
 
+    <div class="box">
+        <h1>Projects</h1>
+
+        
+    </div>
+
+   
+    <div class="main-container">
+        <div class="carousel-section">
+            <div class="carousel-container">
+                <button class="nav-arrow up">
+                    <img src="assets/top.png" alt="Up">
+                </button>
+                <div class="carousel-track">
+                    <div class="card" data-index="0">
+                        <img src="https://ik.imagekit.io/gopichakradhar/luffy/o1.jpeg?updatedAt=1754289569411" alt="Team Member 1">
+                    </div>
+                    <div class="card" data-index="1">
+                        <img src="https://ik.imagekit.io/gopichakradhar/luffy/o2.jpeg?updatedAt=1754289569307" alt="Team Member 2">
+                    </div>
+                    <div class="card" data-index="2">
+                        <img src="https://ik.imagekit.io/gopichakradhar/luffy/o4.jpeg?updatedAt=1754289569398" alt="Team Member 3">
+                    </div>
+                    <div class="card" data-index="3">
+                        <img src="https://ik.imagekit.io/gopichakradhar/luffy/o3.jpeg?updatedAt=1754289569422" alt="Team Member 4">
+                    </div>
+                    <div class="card" data-index="4">
+                        <img src="https://ik.imagekit.io/gopichakradhar/luffy/o5.jpeg?updatedAt=1754289569406" alt="Team Member 5">
+                    </div>
+                    <div class="card" data-index="5">
+                        <img src="https://ik.imagekit.io/gopichakradhar/luffy/o6.jpeg?updatedAt=1754289569438" alt="Team Member 6">
+                    </div>
+                </div>
+                <button class="nav-arrow down">
+                    <img src="https://ik.imagekit.io/gopichakradhar/icons/down.png?updatedAt=1754290523249" alt="Down">
+                </button>
+            </div>
+        </div>
+
+        <div class="controls-section">
+            <div class="nav-controls">
+                <button class="nav-arrow up">
+                    <img src="https://ik.imagekit.io/gopichakradhar/icons/top.png?updatedAt=1754290522765" alt="Up">
+                </button>
+                <button class="nav-arrow down">
+                    <img src="https://ik.imagekit.io/gopichakradhar/icons/down.png?updatedAt=1754290523249" alt="Down">
+                </button>
+            </div>
+
+            <div class="member-info">
+                <h2 class="member-name">Emily Kim</h2>
+                <p class="member-role">Founder</p>
+            </div>
+
+            <div class="dots">
+                <div class="dot active" data-index="0"></div>
+                <div class="dot" data-index="1"></div>
+                <div class="dot" data-index="2"></div>
+                <div class="dot" data-index="3"></div>
+                <div class="dot" data-index="4"></div>
+                <div class="dot" data-index="5"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="box">
+        <a href=# class="btn-glass" onclick="changePlanet(-1); return false;">
+            <img src="data:image/png;base64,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" alt="back">
+        </a>
+
+        <a href=# class="btn-glass" onclick="changePlanet(1); return false;">
+            <img src="data:image/png;base64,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" alt="forward">
+        </a>
+
+    </div>
+
+    <script src="../layout/script.js"></script>
+    
 </body>
 </html>
